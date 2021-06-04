@@ -31,9 +31,10 @@ let text = "Whatever you want to say";
 return {
     payload: {
         type: "MEDIA",
+        mediaL {    
             url: "https://api.voicerss.org/?key=InsertYourKeyHere=en-us&c=MP3&src=" + encodeURIComponent(text),
             contentType: "audio/mp3"
-        
+        }
     }
 };
 ```
